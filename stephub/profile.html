@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1.0, user-scalable=no">
+<title>profile</title>
+<link rel="preload stylesheet" href="css/style.css" as="style">
+<link rel="preload stylesheet" href="css/mobile.css" as="style">
+<link rel="preload stylesheet" href="css/global.css" as="style">
+<link rel="preload stylesheet" href="css/text.css" as="style">
+</head>
+<body id="profile">
+<header class="header header__line">
+<button href="" class="header__left-icon" id="openModal">
+<img src="svg/burger.svg" alt="go back icon">
+</button>
+<h4 class="header__mdl-element">My profile</h4>
+<a class="header__right-icon" href="order.html">
+<img src="svg/bag.svg" alt="basket">
+<span class="header__total">$0</span>
+</a>
+</header>
+<main>
+<div class="container user-info">
+<h3>Zenith Sneaks</h3>
+<span class="t14">zenithsneaks@mail.com</span>
+</div>
+<ul class="menu">
+<li class="menu-item">
+<a href="edit-profile.html" class="menu-link">
+<img src="svg/user-profile.svg" alt="svg icon" class="menu-icon">
+<h5 class="menu-title">Personal info</h5>
+<img src="svg/right-arrow.svg" alt="svg icon" class="menu-arrow">
+</a>
+</li>
+<li class="menu-item">
+<a href="order-history.html" class="menu-link">
+<img src="svg/calendar.svg" alt="svg icon" class="menu-icon">
+<h5 class="menu-title">Order history</h5>
+<img src="svg/right-arrow.svg" alt="svg icon" class="menu-arrow">
+</a>
+</li>
+<li class="menu-item">
+<a href="my-promocodes.html" class="menu-link">
+<img src="svg/gift.svg" alt="svg icon" class="menu-icon">
+<h5 class="menu-title">My promocodes</h5>
+<img src="svg/right-arrow.svg" alt="svg icon" class="menu-arrow">
+</a>
+</li>
+<li class="menu-item">
+<a href="verify-your-phone-number.html" class="menu-link">
+<img src="svg/smartphone-v.svg" alt="svg icon" class="menu-icon">
+<h5 class="menu-title verify-phone-number">Verify phone number</h5>
+<img src="svg/right-arrow.svg" alt="svg icon" class="menu-arrow">
+</a>
+</li>
+<li class="menu-item">
+<a href="verify-your-email.html" class="menu-link">
+<img src="svg/mail-v.svg" alt="svg icon" class="menu-icon">
+<h5 class="menu-title verify-email">Verify email</h5>
+<img src="svg/right-arrow.svg" alt="svg icon" class="menu-arrow">
+</a>
+</li>
+<li class="menu-item">
+<a href="sign-out.html" class="menu-link">
+<img src="svg/log-out.svg" alt="svg icon" class="menu-icon">
+<h5 class="menu-title">Sign out</h5>
+</a>
+</li>
+<li class="menu-item">
+<a href="" class="menu-link">
+<img src="svg/cross.svg" alt="svg icon" class="menu-icon">
+<h5 class="menu-title menu-title__delete">Delete account</h5>
+</a>
+</li>
+</ul>
+</main>
+<div id="modal" class="modal">
+<div class="modal-content">
+<span class="close">&times;</span>
+<span class="line"></span>
+<h2 class="title">Contact us</h2>
+<ul>
+<li class="contact-info">
+<img src="/svg/map-pin.svg" alt="add to cart" class="contact-info__icon">
+<div class="contact-info__text">
+<span class="t14">27 Division St, New York,</span>
+<span class="t14">NY 10002, USA</span>
+</div>
+</li>
+<li class="contact-info">
+<img src="/svg/contact-mail.svg" alt="add to cart" class="contact-info__icon">
+<div class="contact-info__text">
+<span class="t14">stephubsale@mail.com</span>
+<span class="t14">stephubsupport@mail.com</span>
+</div>
+</li>
+<li class="contact-info">
+<img src="/svg/phone-call.svg" alt="add to cart" class="contact-info__icon">
+<div class="contact-info__text">
+<span class="t14">+17 123456789</span>
+<span class="t14">+17 987654321</span>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<footer>
+<ul>
+<li>
+<a href="home.html">
+<img src="svg/home.svg" alt="svg icon">
+</a>
+</li>
+<li>
+<a href="categories.html">
+<img src="svg/search.svg" alt="svg icon">
+</a>
+</li>
+<li>
+<a href="order.html">
+<img src="svg/bag-tab.svg" alt="svg icon">
+</a>
+</li>
+<li>
+<a href="wishlist.html">
+<img src="svg/heart.svg" alt="svg icon">
+</a>
+</li>
+<li>
+<a href="profile.html">
+<img src="svg/user-active.svg" alt="svg icon">
+</a>
+</li>
+</ul>
+</footer>
+</body>
+<script>
+document.getElementById('openModal').onclick = function () {
+document.getElementById('modal').style.display = 'block';
+}
+document.querySelector('.close').onclick = function () {
+document.getElementById('modal').style.display = 'none';
+}
+window.onclick = function (event) {
+if (event.target == document.getElementById('modal')) {
+document.getElementById('modal').style.display = 'none';
+}
+}
+</script>
+</html>
